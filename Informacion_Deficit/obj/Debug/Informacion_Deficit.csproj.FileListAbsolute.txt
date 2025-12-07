@@ -18,3 +18,23 @@ C:\Users\langelmc\Documents\Visual Studio 2015\Projects\Informacion_Deficit\Info
 C:\Users\langelmc\Documents\Visual Studio 2015\Projects\Informacion_Deficit\Informacion_Deficit\bin\Debug\DevExpress.Data.v23.2.xml
 C:\Users\langelmc\Documents\Visual Studio 2015\Projects\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.Aseguramientos.resources
 C:\Users\langelmc\Documents\Visual Studio 2015\Projects\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.csprojResolveAssemblyReference.cache
+D:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.exe
+D:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.pdb
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\Informacion_Deficit.exe.config
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\Informacion_Deficit.exe
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\Informacion_Deficit.pdb
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\AdvancedDataGridView.dll
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\DataGridViewGrouper.dll
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\DevExpress.Data.v23.2.dll
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\AdvancedDataGridView.xml
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\DataGridViewGrouper.pdb
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\DevExpress.Data.v23.2.xml
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\fr\AdvancedDataGridView.resources.dll
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\ru\AdvancedDataGridView.resources.dll
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.csprojResolveAssemblyReference.cache
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.AperturasRangoHorarios.resources
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.Aseguramientos.resources
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.Form1.resources
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.InsertProxAperturas.resources
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.Properties.Resources.resources
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.csproj.GenerateResource.Cache

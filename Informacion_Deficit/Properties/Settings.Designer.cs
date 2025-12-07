@@ -26,8 +26,7 @@ namespace Informacion_Deficit.Properties {
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=10.10.12.5;Initial Catalog=PSFV;Persist Security Info=True;User ID=sa" +
-            ";Password=a3.2415")]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=DESKTOP-934R1DR;Initial Catalog=PSFV;Integrated Security=True;")]
         public string PSFVConnectionString {
             get {
                 return ((string)(this["PSFVConnectionString"]));
@@ -37,7 +36,7 @@ namespace Informacion_Deficit.Properties {
         [global::System.Configuration.ApplicationScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
         [global::System.Configuration.SpecialSettingAttribute(global::System.Configuration.SpecialSetting.ConnectionString)]
-        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=10.10.12.5;Initial Catalog=SIGERE;User ID=sigedi;Password=sigedi")]
+        [global::System.Configuration.DefaultSettingValueAttribute("Data Source=DESKTOP-934R1DR;Initial Catalog=SIGERE;Integrated Security=True;")]
         public string SIGEREConnectionString {
             get {
                 return ((string)(this["SIGEREConnectionString"]));

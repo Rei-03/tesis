@@ -3,20 +3,20 @@
   <Profiles />
   <Settings>
     <Setting Name="PSFVConnectionString" Type="(Connection string)" Scope="Application">
-      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
-&lt;SerializableConnectionString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
-  &lt;ConnectionString&gt;Data Source=10.10.12.5;Initial Catalog=PSFV;Persist Security Info=True;User ID=sa;Password=a3.2415&lt;/ConnectionString&gt;
-  &lt;ProviderName&gt;System.Data.SqlClient&lt;/ProviderName&gt;
-&lt;/SerializableConnectionString&gt;</DesignTimeValue>
-      <Value Profile="(Default)">Data Source=10.10.12.5;Initial Catalog=PSFV;Persist Security Info=True;User ID=sa;Password=a3.2415</Value>
+      <DesignTimeValue Profile="(Default)"><?xml version="1.0" encoding="utf-16"?>
+<SerializableConnectionString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ConnectionString>Data Source=DESKTOP-934R1DR;Initial Catalog=PSFV;Integrated Security=True;</ConnectionString>
+  <ProviderName>System.Data.SqlClient</ProviderName>
+</SerializableConnectionString></DesignTimeValue>
+      <Value Profile="(Default)">Data Source=DESKTOP-934R1DR;Initial Catalog=PSFV;Integrated Security=True;</Value>
     </Setting>
     <Setting Name="SIGEREConnectionString" Type="(Connection string)" Scope="Application">
-      <DesignTimeValue Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
-&lt;SerializableConnectionString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
-  &lt;ConnectionString&gt;Data Source=10.10.12.5;Initial Catalog=SIGERE;User ID=sigedi;Password=sigedi&lt;/ConnectionString&gt;
-  &lt;ProviderName&gt;System.Data.SqlClient&lt;/ProviderName&gt;
-&lt;/SerializableConnectionString&gt;</DesignTimeValue>
-      <Value Profile="(Default)">Data Source=10.10.12.5;Initial Catalog=SIGERE;User ID=sigedi;Password=sigedi</Value>
+      <DesignTimeValue Profile="(Default)"><?xml version="1.0" encoding="utf-16"?>
+<SerializableConnectionString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ConnectionString>Data Source=DESKTOP-934R1DR;Initial Catalog=SIGERE;Integrated Security=True;</ConnectionString>
+  <ProviderName>System.Data.SqlClient</ProviderName>
+</SerializableConnectionString></DesignTimeValue>
+      <Value Profile="(Default)">Data Source=DESKTOP-934R1DR;Initial Catalog=SIGERE;Integrated Security=True;</Value>
     </Setting>
   </Settings>
 </SettingsFile>
