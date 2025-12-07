@@ -1,0 +1,10 @@
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\bin\Debug\DataGridViewGrouper.dll.config
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\bin\Debug\DataGridViewGrouper.dll
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\bin\Debug\DataGridViewGrouper.pdb
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\obj\Debug\DataGridViewGrouper.csprojResolveAssemblyReference.cache
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\obj\Debug\Subro.Controls.DataGridViewGrouperControl.resources
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\obj\Debug\DataGridViewGrouper.Properties.Resources.resources
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\obj\Debug\Subro.Controls.SearchBoxBase.resources
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\obj\Debug\DataGridViewGrouper.csproj.GenerateResource.Cache
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\obj\Debug\DataGridViewGrouper.dll
+C:\Users\langelmc\Downloads\DataGridViewGrouper\DataGridViewGrouper\obj\Debug\DataGridViewGrouper.pdb
