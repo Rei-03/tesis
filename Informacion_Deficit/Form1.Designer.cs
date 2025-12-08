@@ -124,26 +124,30 @@
             this.SuspendLayout();
             // 
             // menuStrip1
-            // 
-            this.menuStrip1.Font = new System.Drawing.Font("Palatino Linotype", 13.8F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
+            //
+            this.menuStrip1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(128)))), ((int)(((byte)(185)))));
+            this.menuStrip1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.menuStrip1.ForeColor = System.Drawing.Color.White;
+            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.archivoToolStripMenuItem,
             this.editarToolStripMenuItem,
             this.reportesToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Padding = new System.Windows.Forms.Padding(7, 3, 0, 3);
-            this.menuStrip1.Size = new System.Drawing.Size(1203, 42);
+            this.menuStrip1.Padding = new System.Windows.Forms.Padding(8, 4, 0, 4);
+            this.menuStrip1.Size = new System.Drawing.Size(1203, 48);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             // 
             // archivoToolStripMenuItem
-            // 
+            //
             this.archivoToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.exportarToolStripMenuItem});
+            this.archivoToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.archivoToolStripMenuItem.ForeColor = System.Drawing.Color.White;
             this.archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
-            this.archivoToolStripMenuItem.Size = new System.Drawing.Size(110, 36);
+            this.archivoToolStripMenuItem.Size = new System.Drawing.Size(110, 40);
             this.archivoToolStripMenuItem.Text = "Archivo";
             // 
             // exportarToolStripMenuItem
@@ -154,13 +158,15 @@
             this.exportarToolStripMenuItem.Click += new System.EventHandler(this.exportarToolStripMenuItem_Click);
             // 
             // editarToolStripMenuItem
-            // 
+            //
             this.editarToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.insertarToolStripMenuItem,
             this.modificarToolStripMenuItem,
             this.eliminarToolStripMenuItem});
+            this.editarToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.editarToolStripMenuItem.ForeColor = System.Drawing.Color.White;
             this.editarToolStripMenuItem.Name = "editarToolStripMenuItem";
-            this.editarToolStripMenuItem.Size = new System.Drawing.Size(93, 36);
+            this.editarToolStripMenuItem.Size = new System.Drawing.Size(93, 40);
             this.editarToolStripMenuItem.Text = "Editar";
             // 
             // insertarToolStripMenuItem
@@ -197,14 +203,16 @@
             this.eliminarToolStripMenuItem.Text = "Eliminar";
             // 
             // reportesToolStripMenuItem
-            // 
+            //
             this.reportesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.totalHorasXDiaToolStripMenuItem,
             this.aperturasXDiaToolStripMenuItem,
             this.aperturasEnRangoDeHorariosToolStripMenuItem,
             this.diarioDeOperacionesToolStripMenuItem});
+            this.reportesToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.reportesToolStripMenuItem.ForeColor = System.Drawing.Color.White;
             this.reportesToolStripMenuItem.Name = "reportesToolStripMenuItem";
-            this.reportesToolStripMenuItem.Size = new System.Drawing.Size(121, 36);
+            this.reportesToolStripMenuItem.Size = new System.Drawing.Size(121, 40);
             this.reportesToolStripMenuItem.Text = "Reportes";
             // 
             // totalHorasXDiaToolStripMenuItem
@@ -235,8 +243,9 @@
             this.diarioDeOperacionesToolStripMenuItem.Text = "Diario de Operaciones";
             // 
             // panel1
-            // 
-            this.panel1.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            //
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(248)))), ((int)(((byte)(250)))));
+            this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel1.Controls.Add(this.button3);
             this.panel1.Controls.Add(this.dtFecha);
             this.panel1.Controls.Add(this.button2);
@@ -256,48 +265,74 @@
             this.panel1.TabIndex = 1;
             // 
             // button2
-            // 
+            //
+            this.button2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(204)))), ((int)(((byte)(113)))));
+            this.button2.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(174)))), ((int)(((byte)(96)))));
+            this.button2.FlatAppearance.BorderSize = 0;
+            this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button2.ForeColor = System.Drawing.Color.White;
             this.button2.Location = new System.Drawing.Point(913, 138);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(138, 38);
             this.button2.TabIndex = 8;
             this.button2.Text = "Actualizar";
-            this.button2.UseVisualStyleBackColor = true;
+            this.button2.UseVisualStyleBackColor = false;
             this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // bActualizar
-            // 
+            //
+            this.bActualizar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
+            this.bActualizar.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(41)))), ((int)(((byte)(128)))), ((int)(((byte)(185)))));
+            this.bActualizar.FlatAppearance.BorderSize = 0;
+            this.bActualizar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.bActualizar.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bActualizar.ForeColor = System.Drawing.Color.White;
             this.bActualizar.Location = new System.Drawing.Point(12, 120);
             this.bActualizar.Name = "bActualizar";
             this.bActualizar.Size = new System.Drawing.Size(138, 38);
             this.bActualizar.TabIndex = 7;
             this.bActualizar.Text = "Actualizar";
-            this.bActualizar.UseVisualStyleBackColor = true;
+            this.bActualizar.UseVisualStyleBackColor = false;
             this.bActualizar.Click += new System.EventHandler(this.bActualizar_Click);
             // 
             // button1
-            // 
+            //
+            this.button1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(76)))), ((int)(((byte)(60)))));
+            this.button1.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(57)))), ((int)(((byte)(43)))));
+            this.button1.FlatAppearance.BorderSize = 0;
+            this.button1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.button1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.button1.ForeColor = System.Drawing.Color.White;
             this.button1.Location = new System.Drawing.Point(177, 61);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(165, 39);
             this.button1.TabIndex = 6;
             this.button1.Text = "Limpiar Bloque 2";
-            this.button1.UseVisualStyleBackColor = true;
+            this.button1.UseVisualStyleBackColor = false;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // bBloque1
-            // 
+            //
+            this.bBloque1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(76)))), ((int)(((byte)(60)))));
+            this.bBloque1.FlatAppearance.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(57)))), ((int)(((byte)(43)))));
+            this.bBloque1.FlatAppearance.BorderSize = 0;
+            this.bBloque1.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.bBloque1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.bBloque1.ForeColor = System.Drawing.Color.White;
             this.bBloque1.Location = new System.Drawing.Point(177, 8);
             this.bBloque1.Name = "bBloque1";
             this.bBloque1.Size = new System.Drawing.Size(165, 39);
             this.bBloque1.TabIndex = 5;
             this.bBloque1.Text = "Limpiar Bloque 1";
-            this.bBloque1.UseVisualStyleBackColor = true;
+            this.bBloque1.UseVisualStyleBackColor = false;
             this.bBloque1.Click += new System.EventHandler(this.bBloque1_Click);
             // 
             // lBloq2
-            // 
+            //
             this.lBloq2.AutoSize = true;
+            this.lBloq2.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lBloq2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(73)))), ((int)(((byte)(94)))));
             this.lBloq2.Location = new System.Drawing.Point(22, 69);
             this.lBloq2.Name = "lBloq2";
             this.lBloq2.Size = new System.Drawing.Size(129, 23);
@@ -305,8 +340,10 @@
             this.lBloq2.Text = "Bloque 2: 0 MW";
             // 
             // lBloq1
-            // 
+            //
             this.lBloq1.AutoSize = true;
+            this.lBloq1.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lBloq1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(73)))), ((int)(((byte)(94)))));
             this.lBloq1.Location = new System.Drawing.Point(22, 16);
             this.lBloq1.Name = "lBloq1";
             this.lBloq1.Size = new System.Drawing.Size(129, 23);
@@ -314,8 +351,10 @@
             this.lBloq1.Text = "Bloque 1: 0 MW";
             // 
             // lTotal
-            // 
+            //
             this.lTotal.AutoSize = true;
+            this.lTotal.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lTotal.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
             this.lTotal.Location = new System.Drawing.Point(595, 77);
             this.lTotal.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lTotal.Name = "lTotal";
@@ -324,8 +363,10 @@
             this.lTotal.Text = "Total MW (Afectados + Asegurados):";
             // 
             // lAseguramientos
-            // 
+            //
             this.lAseguramientos.AutoSize = true;
+            this.lAseguramientos.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lAseguramientos.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(204)))), ((int)(((byte)(113)))));
             this.lAseguramientos.Location = new System.Drawing.Point(885, 32);
             this.lAseguramientos.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lAseguramientos.Name = "lAseguramientos";
@@ -334,8 +375,10 @@
             this.lAseguramientos.Text = "MW Asegurados:";
             // 
             // lMWAfectados
-            // 
+            //
             this.lMWAfectados.AutoSize = true;
+            this.lMWAfectados.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lMWAfectados.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(76)))), ((int)(((byte)(60)))));
             this.lMWAfectados.Location = new System.Drawing.Point(595, 32);
             this.lMWAfectados.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lMWAfectados.Name = "lMWAfectados";
@@ -822,7 +865,7 @@
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.menuStrip1);
-            this.Font = new System.Drawing.Font("Palatino Linotype", 10F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))));
+            this.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MainMenuStrip = this.menuStrip1;
             this.Margin = new System.Windows.Forms.Padding(4);
