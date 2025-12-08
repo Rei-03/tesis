@@ -5,18 +5,18 @@
     <Setting Name="PSFVConnectionString" Type="(Connection string)" Scope="Application">
       <DesignTimeValue Profile="(Default)"><?xml version="1.0" encoding="utf-16"?>
 <SerializableConnectionString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <ConnectionString>Data Source=DESKTOP-934R1DR;Initial Catalog=PSFV;Integrated Security=True;</ConnectionString>
+  <ConnectionString>Data Source=localhost;Initial Catalog=PSFV;Integrated Security=True;</ConnectionString>
   <ProviderName>System.Data.SqlClient</ProviderName>
 </SerializableConnectionString></DesignTimeValue>
-      <Value Profile="(Default)">Data Source=DESKTOP-934R1DR;Initial Catalog=PSFV;Integrated Security=True;</Value>
+      <Value Profile="(Default)">Data Source=localhost;Initial Catalog=PSFV;Integrated Security=True;</Value>
     </Setting>
     <Setting Name="SIGEREConnectionString" Type="(Connection string)" Scope="Application">
       <DesignTimeValue Profile="(Default)"><?xml version="1.0" encoding="utf-16"?>
 <SerializableConnectionString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <ConnectionString>Data Source=DESKTOP-934R1DR;Initial Catalog=SIGERE;Integrated Security=True;</ConnectionString>
+  <ConnectionString>Data Source=localhost;Initial Catalog=SIGERE;Integrated Security=True;</ConnectionString>
   <ProviderName>System.Data.SqlClient</ProviderName>
 </SerializableConnectionString></DesignTimeValue>
-      <Value Profile="(Default)">Data Source=DESKTOP-934R1DR;Initial Catalog=SIGERE;Integrated Security=True;</Value>
+      <Value Profile="(Default)">Data Source=localhost;Initial Catalog=SIGERE;Integrated Security=True;</Value>
     </Setting>
   </Settings>
 </SettingsFile>

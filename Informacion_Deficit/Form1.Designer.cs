@@ -147,10 +147,11 @@
             this.archivoToolStripMenuItem.Text = "Archivo";
             // 
             // exportarToolStripMenuItem
-            // 
+            //
             this.exportarToolStripMenuItem.Name = "exportarToolStripMenuItem";
             this.exportarToolStripMenuItem.Size = new System.Drawing.Size(189, 36);
             this.exportarToolStripMenuItem.Text = "Exportar";
+            this.exportarToolStripMenuItem.Click += new System.EventHandler(this.exportarToolStripMenuItem_Click);
             // 
             // editarToolStripMenuItem
             // 
@@ -207,16 +208,18 @@
             this.reportesToolStripMenuItem.Text = "Reportes";
             // 
             // totalHorasXDiaToolStripMenuItem
-            // 
+            //
             this.totalHorasXDiaToolStripMenuItem.Name = "totalHorasXDiaToolStripMenuItem";
             this.totalHorasXDiaToolStripMenuItem.Size = new System.Drawing.Size(435, 36);
             this.totalHorasXDiaToolStripMenuItem.Text = "Total Horas x Dia";
+            this.totalHorasXDiaToolStripMenuItem.Click += new System.EventHandler(this.totalHorasXDiaToolStripMenuItem_Click);
             // 
             // aperturasXDiaToolStripMenuItem
-            // 
+            //
             this.aperturasXDiaToolStripMenuItem.Name = "aperturasXDiaToolStripMenuItem";
             this.aperturasXDiaToolStripMenuItem.Size = new System.Drawing.Size(435, 36);
             this.aperturasXDiaToolStripMenuItem.Text = "Aperturas x Dia";
+            this.aperturasXDiaToolStripMenuItem.Click += new System.EventHandler(this.aperturasEnRangoDeHorariosToolStripMenuItem_Click);
             // 
             // aperturasEnRangoDeHorariosToolStripMenuItem
             // 
@@ -809,7 +812,6 @@
             this.button3.TabIndex = 10;
             this.button3.UseVisualStyleBackColor = true;
             this.button3.Click += new System.EventHandler(this.button3_Click);
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 23F);

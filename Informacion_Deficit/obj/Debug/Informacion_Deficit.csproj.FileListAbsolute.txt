@@ -38,3 +38,6 @@ d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\I
 d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.InsertProxAperturas.resources
 d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.Properties.Resources.resources
 d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.csproj.GenerateResource.Cache
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\EPPlus.dll
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\bin\Debug\EPPlus.xml
+d:\nuevo\Informacion_Deficit\Informacion_Deficit\Informacion_Deficit\obj\Debug\Informacion_Deficit.TotalHorasXDia.resources
