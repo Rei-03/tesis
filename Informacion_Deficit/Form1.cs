@@ -15,7 +15,6 @@ namespace Informacion_Deficit
     {
         double mwAseg = 0;
         double mwAf = 0;
-        double deficit = 0;
         public Form1()
         {
             InitializeComponent();
@@ -133,8 +132,7 @@ namespace Informacion_Deficit
             }
             lAseguramientos.Text = "MW Asegurados: " + mwAseg;
 
-            deficit = mwAf - mwAseg;
-            lTotal.Text = "Total MW (Afectados + Asegurados): " + (mwAf + mwAseg) + " | Déficit: " + deficit + " MW";
+            lTotal.Text = "Total MW (Afectados + Asegurados): " + (mwAf + mwAseg);
         }
 
         private void insertarToolStripMenuItem_Click(object sender, EventArgs e)
